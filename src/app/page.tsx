@@ -757,7 +757,7 @@ export default function HomePage() {
             Meet Our Dedicated Executive Council
           </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Member 1: Saminu Abdu */}
             <div className="flex flex-col items-center space-y-4">
               <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-heritage-gold/50 shadow-lg relative group bg-sage-mist">
@@ -780,42 +780,63 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Member 2: Amos Ibrahim Agwom */}
+            {/* Member 2: Jessica Dazang Tanzamado */}
             <div className="flex flex-col items-center space-y-4">
               <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-gray-100 shadow-lg relative group bg-sage-mist">
                 <Image
-                  src="/images/executives/amos-ibrahim-agwom.jpg"
-                  alt="Amos Ibrahim Agwom"
+                  src="/images/executives/jessica-dazang-tanzamado.jpg"
+                  alt="Jessica Dazang Tanzamado I-ESCP, I-SSCP"
                   fill
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
               <div className="text-center">
-                <h3 className="font-heading font-bold text-lg text-[#0e1e17]">Amos Ibrahim Agwom</h3>
-                <span className="text-[11px] font-mono text-heritage-gold font-bold block">MAF, MSSD, B.Sc, I-SSCP</span>
-                <p className="text-xs text-forest-green font-bold uppercase mt-0.5">Vice Chairman Social Standards</p>
+                <h3 className="font-heading font-bold text-lg text-[#0e1e17]">Jessica Dazang Tanzamado</h3>
+                <span className="text-[11px] font-mono text-heritage-gold font-bold block">I-ESCP, I-SSCP</span>
+                <p className="text-xs text-forest-green font-bold uppercase mt-0.5">Vice President (Environmental Standards)</p>
               </div>
               <div className="flex items-center gap-3 text-gray-400">
-                <a href="mailto:vc.social@cesspa.org.ng" className="hover:text-[#16a34a] transition-colors" aria-label="Email">
-                  <span className="text-xs font-semibold">vc.social@cesspa.org.ng</span>
+                <a href="mailto:vp.environmental@cesspa.org.ng" className="hover:text-[#16a34a] transition-colors" aria-label="Email">
+                  <span className="text-xs font-semibold">vp.environmental@cesspa.org.ng</span>
                 </a>
               </div>
             </div>
 
-            {/* Member 3: ORGA Joseph Terfa */}
+            {/* Member 3: Dr. Damilola Emmanuel Adesina */}
             <div className="flex flex-col items-center space-y-4">
               <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-gray-100 shadow-lg relative group bg-sage-mist">
                 <Image
-                  src="/images/executives/orga-joseph-terfa.jpg"
-                  alt="ORGA Joseph Terfa"
+                  src="/images/executives/dr-damilola-emmanuel-adesina.jpg"
+                  alt="Dr. Damilola Emmanuel Adesina"
                   fill
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
               <div className="text-center">
-                <h3 className="font-heading font-bold text-lg text-[#0e1e17]">ORGA Joseph Terfa</h3>
-                <span className="text-[11px] font-mono text-heritage-gold font-bold block">I-SSCP, I-ESCP</span>
-                <p className="text-xs text-forest-green font-bold uppercase mt-0.5">Interim National Secretary</p>
+                <h3 className="font-heading font-bold text-lg text-[#0e1e17]">Dr. Damilola Emmanuel Adesina</h3>
+                <p className="text-xs text-forest-green font-bold uppercase mt-1">Vice President (Social Standards)</p>
+              </div>
+              <div className="flex items-center gap-3 text-gray-400">
+                <a href="mailto:vp.social@cesspa.org.ng" className="hover:text-[#16a34a] transition-colors" aria-label="Email">
+                  <span className="text-xs font-semibold">vp.social@cesspa.org.ng</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Member 4: Orga Joseph Terfa */}
+            <div className="flex flex-col items-center space-y-4">
+              <div className="w-44 h-44 rounded-full overflow-hidden border-4 border-gray-100 shadow-lg relative group bg-sage-mist">
+                <Image
+                  src="/images/executives/orga-joseph-terfa.jpg"
+                  alt="Orga Joseph Terfa I-ESCP, I-SSCP"
+                  fill
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="text-center">
+                <h3 className="font-heading font-bold text-lg text-[#0e1e17]">Orga Joseph Terfa</h3>
+                <span className="text-[11px] font-mono text-heritage-gold font-bold block">I-ESCP, I-SSCP</span>
+                <p className="text-xs text-forest-green font-bold uppercase mt-0.5">Secretary General</p>
               </div>
               <div className="flex items-center gap-3 text-gray-400">
                 <a href="mailto:secgen@cesspa.org.ng" className="hover:text-[#16a34a] transition-colors" aria-label="Email">

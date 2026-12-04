@@ -42,13 +42,22 @@ export const IMAGES = {
   // Leadership & Governance
   leadership: {
     president: "/images/executives/saminu-abdu.jpg",
-    viceChairmanSocial: "/images/executives/amos-ibrahim-agwom.jpg",
-    secretary: "/images/executives/orga-joseph-terfa.jpg",
-    asstSecretary: "/images/executives/oluwafemi-adedoyin-florence.jpg",
-    financialSec: "/images/executives/deborah-abieyuwa-aiguokun.jpg",
+    vpEnvironmental: "/images/executives/jessica-dazang-tanzamado.jpg",
+    vpSocial: "/images/executives/dr-damilola-emmanuel-adesina.jpg",
+    secretaryGeneral: "/images/executives/orga-joseph-terfa.jpg",
+    asstSecretaryGeneral: "/images/executives/lawrence-chinagorom-ekeh.jpg",
+    treasurer: "/images/executives/musa-muhammad-dandikko.jpg",
+    financialSec: "/images/executives/amos-ibrahim-agwom.jpg",
+    asstFinancialSec: "/images/executives/risikat-bukola-mustapha.jpg",
     publicitySec: "/images/executives/aminu-maiadua-suleiman.jpg",
-    treasurer: "/images/executives/riskat-bukola-mustapha.jpg",
+    internalAuditor: "/images/executives/nelson-sunday-nwonu.jpg",
+    legalAdvisor: "/images/executives/osarodion-ighodaro.jpg",
+    zonalSouthWest: "/images/coordinators/oluwafemi-adedoyin-florence.jpg",
+    zonalSouthEast: "/images/coordinators/dr-samuel-chukwuemeka-nwamini.jpg",
+    zonalSouthSouth: "/images/coordinators/aiguokun-deborah-abieyuwa.jpg",
     zonalNorthCentral: "/images/coordinators/nkom-achi-emmanuel.jpg",
+    zonalNorthEast: "/images/coordinators/yunusa-yakubu-galadima.jpg",
+    zonalNorthWest: "/images/coordinators/dalhat-maitama-garba.jpg",
   },
 
   // Events & Symposia

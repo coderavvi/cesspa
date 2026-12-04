@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { Mail, ShieldCheck, MapPin, Award } from "lucide-react";
+import { Mail, Phone, ShieldCheck, MapPin } from "lucide-react";
 import { Section } from "@/components/shared/Section";
 import { Eyebrow } from "@/components/shared/Eyebrow";
 
@@ -17,6 +17,7 @@ export interface LeadershipMember {
   office: string;
   portfolio: string;
   email: string;
+  phone?: string;
   image: string;
   isNationalPresident?: boolean;
 }
@@ -33,104 +34,237 @@ export const ALL_LEADERSHIP_MEMBERS: LeadershipMember[] = [
     category: "executive",
     badge: "NATIONAL PRESIDENT",
     badgeVariant: "president",
-    office: "National Secretariat, Abuja",
+    office: "ATBU Bauchi",
     portfolio: "Strategic Governance, Institutional Engagement & National Leadership",
     email: "president@cesspa.org.ng",
+    phone: "+2348036984923",
     image: "/images/executives/saminu-abdu.jpg",
     isNationalPresident: true,
   },
   {
     id: "exec-2",
-    name: "Amos Ibrahim Agwom",
-    credentials: "MAF, MSSD, B.Sc, I-SSCP, CESSPA, AFAn, IMCON",
-    role: "Interim National Vice Chairman Sustainable Social Standard",
+    name: "Jessica Dazang Tanzamado",
+    credentials: "I-ESCP, I-SSCP",
+    role: "Vice President (Environmental Standards)",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat, Abuja",
-    portfolio: "Sustainable Social Standards Enhancement, Community Inclusion & Safeguards",
-    email: "vc.social@cesspa.org.ng",
-    image: "/images/executives/amos-ibrahim-agwom.jpg",
+    office: "FCT Primary Health Care Board, Area 3 Garki, Abuja",
+    portfolio: "Environmental Standards Governance, Ecological Safeguards & Regulatory Compliance",
+    email: "vp.environmental@cesspa.org.ng",
+    phone: "+2348037870082",
+    image: "/images/executives/jessica-dazang-tanzamado.jpg",
   },
   {
     id: "exec-3",
-    name: "ORGA Joseph Terfa",
-    credentials: "I-SSCP, I-ESCP",
-    role: "Interim National Secretary",
+    name: "Dr. Damilola Emmanuel Adesina",
+    role: "Vice President (Social Standards)",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat HQ, Abuja",
-    portfolio: "Secretariat Operations, Council Records, Official Communications",
-    email: "secgen@cesspa.org.ng",
-    image: "/images/executives/orga-joseph-terfa.jpg",
+    office: "Ecosphere Consulting Ltd, 47, Ahmed Joda Crescent, Kado Estate, Kado Abuja",
+    portfolio: "Social Standards Enhancement, Community Inclusion & Safeguards",
+    email: "vp.social@cesspa.org.ng",
+    phone: "+2348068974305",
+    image: "/images/executives/dr-damilola-emmanuel-adesina.jpg",
   },
   {
     id: "exec-4",
-    name: "Oluwafemi Adedoyin Florence",
-    credentials: "NES, F-ESCP",
-    role: "Interim National Assistant Secretary",
+    name: "Orga Joseph Terfa",
+    credentials: "I-ESCP, I-SSCP",
+    role: "Secretary General",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat, Abuja",
-    portfolio: "Administrative Coordination, Secretariat Archives & Documentation",
-    email: "asst.sec@cesspa.org.ng",
-    image: "/images/executives/oluwafemi-adedoyin-florence.jpg",
+    office: "Results Area 3 NG-CARES, Ministry of Industry Trade and Investment, Benue State",
+    portfolio: "Secretariat Operations, Council Records & Official Communications",
+    email: "secgen@cesspa.org.ng",
+    phone: "+2348064612084",
+    image: "/images/executives/orga-joseph-terfa.jpg",
   },
   {
     id: "exec-5",
-    name: "Deborah Abieyuwa Aiguokun",
-    role: "Interim Financial Secretary",
+    name: "Lawrence Chinagorom Ekeh",
+    credentials: "I-ESCP",
+    role: "Assistant Secretary General",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat, Abuja",
-    portfolio: "Financial Records, Accounts Management & Dues Verification",
-    email: "finance@cesspa.org.ng",
-    image: "/images/executives/deborah-abieyuwa-aiguokun.jpg",
+    office: "HSE 222 First Avenue, FHA Estate, Lugbe, Abuja",
+    portfolio: "Administrative Coordination, Secretariat Archives & Documentation",
+    email: "asst.sec@cesspa.org.ng",
+    phone: "+2348069121837",
+    image: "/images/executives/lawrence-chinagorom-ekeh.jpg",
   },
   {
     id: "exec-6",
-    name: "Aminu Mai'adua Suleiman",
-    role: "Interim National Publicity Secretary",
+    name: "Musa Muhammad Dandikko",
+    credentials: "F-ESCP, F-SSCP, T3-NPCP",
+    role: "Treasurer",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat, Abuja",
-    portfolio: "Media Strategy, Public Relations, Press Releases & Information Dissemination",
-    email: "publicity@cesspa.org.ng",
-    image: "/images/executives/aminu-maiadua-suleiman.jpg",
+    office: "Procurement Department, Federal College of Education, Katsina, Katsina State",
+    portfolio: "Treasury Management, Fiduciary Oversight & Fund Stewardship",
+    email: "treasurer@cesspa.org.ng",
+    phone: "+2347086378638",
+    image: "/images/executives/musa-muhammad-dandikko.jpg",
   },
   {
     id: "exec-7",
-    name: "Riskat Bukola Mustapha",
-    credentials: "Certified Environmental Standard Professional",
-    role: "Interim Assistant Treasurer",
+    name: "Amos Ibrahim Agwom",
+    credentials: "I-SSCP",
+    role: "Financial Secretary",
     category: "executive",
     badge: "EXECUTIVE COUNCIL",
     badgeVariant: "executive",
-    office: "National Secretariat, Abuja",
-    portfolio: "Treasury Support, Member Welfare & Fiduciary Accounting",
-    email: "treasury@cesspa.org.ng",
-    image: "/images/executives/riskat-bukola-mustapha.jpg",
+    office: "Development Exchange Centre (DEC), No. 5 Kaduna Road G.R.A Off Ahmadu Bello Way, Bauchi",
+    portfolio: "Financial Records, Accounts Management & Dues Verification",
+    email: "finance@cesspa.org.ng",
+    phone: "+2348097642510",
+    image: "/images/executives/amos-ibrahim-agwom.jpg",
+  },
+  {
+    id: "exec-8",
+    name: "Risikat Bukola Mustapha",
+    credentials: "I-ESCP, I-SSCP",
+    role: "Assistant Financial Secretary",
+    category: "executive",
+    badge: "EXECUTIVE COUNCIL",
+    badgeVariant: "executive",
+    office: "Shehu Idris College of Health Sciences and Technology, Makarfi, Kaduna State",
+    portfolio: "Financial Administration Support, Member Dues & Ledger Reconciliation",
+    email: "asst.finance@cesspa.org.ng",
+    phone: "+2348057744602",
+    image: "/images/executives/risikat-bukola-mustapha.jpg",
+  },
+  {
+    id: "exec-9",
+    name: "Aminu Mai'adua Suleiman",
+    credentials: "I-ESCP, I-SSCP",
+    role: "Publicity Secretary",
+    category: "executive",
+    badge: "EXECUTIVE COUNCIL",
+    badgeVariant: "executive",
+    office: "National Steel Raw Materials Exploration Agency, Kaduna",
+    portfolio: "Media Strategy, Public Relations, Press Releases & Information Dissemination",
+    email: "aminumaiaduas@gmail.com",
+    phone: "+2348036350750",
+    image: "/images/executives/aminu-maiadua-suleiman.jpg",
+  },
+  {
+    id: "exec-10",
+    name: "Nelson Sunday Nwonu",
+    credentials: "I-ESCP",
+    role: "Internal Auditor",
+    category: "executive",
+    badge: "EXECUTIVE COUNCIL",
+    badgeVariant: "executive",
+    office: "Ministry of Environment, Block 11, Centenary City, Abakaliki",
+    portfolio: "Internal Controls, Financial Compliance & Audit Verification",
+    email: "auditor@cesspa.org.ng",
+    phone: "+2348037794040",
+    image: "/images/executives/nelson-sunday-nwonu.jpg",
+  },
+  {
+    id: "exec-11",
+    name: "Osarodion Ighodaro",
+    credentials: "I-ESCP, I-SSCP",
+    role: "Legal Advisor",
+    category: "executive",
+    badge: "EXECUTIVE COUNCIL",
+    badgeVariant: "executive",
+    office: "5th Floor, Block D, Secretariat Building, Sapele Road, Benin City, Edo State",
+    portfolio: "Constitutional Compliance, Legal Counsel & Regulatory Governance",
+    email: "legal@cesspa.org.ng",
+    phone: "+2348102166412",
+    image: "/images/executives/osarodion-ighodaro.jpg",
   },
 
   // ==========================================
   // ZONAL LEADERSHIP
   // ==========================================
   {
-    id: "exec-8",
-    name: "Nkom Achi Emmanuel",
-    credentials: "I-ESCP, I-SSCP, CBOP",
-    role: "Interim North Central Zonal Coordinator",
+    id: "zonal-1",
+    name: "Oluwafemi Adedoyin Florence",
+    credentials: "F-ESCP",
+    role: "South-West Coordinator",
     category: "zonal",
     badge: "ZONAL COORDINATOR",
     badgeVariant: "zonal",
-    office: "North Central Secretariat (FCT & Middle Belt)",
-    portfolio: "Zonal Chapter Mobilization, Grassroots Engagement & Middle Belt Coordination",
+    office: "2 Unity Estate, 3rd GRA Extension, Ado-Ekiti",
+    portfolio: "South-West Zonal Chapter Mobilization, State Liaison & Member Coordination",
+    email: "southwest@cesspa.org.ng",
+    phone: "+2348032246850",
+    image: "/images/coordinators/oluwafemi-adedoyin-florence.jpg",
+  },
+  {
+    id: "zonal-2",
+    name: "Dr. Samuel Chukwuemeka Nwamini",
+    credentials: "I-ESCP, I-SSCP",
+    role: "South-East Coordinator",
+    category: "zonal",
+    badge: "ZONAL COORDINATOR",
+    badgeVariant: "zonal",
+    office: "Ebonyi State University, Abakaliki, Ebonyi State, Nigeria",
+    portfolio: "South-East Zonal Chapter Mobilization, State Liaison & Member Coordination",
+    email: "samnwamini@ebsu.edu.ng",
+    phone: "+2348060904655",
+    image: "/images/coordinators/dr-samuel-chukwuemeka-nwamini.jpg",
+  },
+  {
+    id: "zonal-3",
+    name: "Aiguokun Deborah Abieyuwa",
+    credentials: "I-ESCP",
+    role: "South-South Coordinator",
+    category: "zonal",
+    badge: "ZONAL COORDINATOR",
+    badgeVariant: "zonal",
+    office: "Apex Chord Innovations (Red Plaza, 3rd Floor), Ekae Bus Stop Junction, Sapele Road, Benin City",
+    portfolio: "South-South Zonal Chapter Mobilization, State Liaison & Member Coordination",
+    email: "southsouth@cesspa.org.ng",
+    phone: "+2348145235057",
+    image: "/images/coordinators/aiguokun-deborah-abieyuwa.jpg",
+  },
+  {
+    id: "zonal-4",
+    name: "Nkom Achi Emmanuel",
+    role: "North-Central Coordinator",
+    category: "zonal",
+    badge: "ZONAL COORDINATOR",
+    badgeVariant: "zonal",
+    office: "NESREA, North Central Zonal Headquarters, Jos",
+    portfolio: "North-Central Zonal Chapter Mobilization, Grassroots Engagement & Middle Belt Coordination",
     email: "northcentral@cesspa.org.ng",
+    phone: "+2348081657336",
     image: "/images/coordinators/nkom-achi-emmanuel.jpg",
+  },
+  {
+    id: "zonal-5",
+    name: "Yunusa Yakubu Galadima",
+    role: "North-East Coordinator",
+    category: "zonal",
+    badge: "ZONAL COORDINATOR",
+    badgeVariant: "zonal",
+    office: "Federal Ministry of Environment, Plot 444, Aguiyi Ironsi Street, Green Building, Maitama, Abuja",
+    portfolio: "North-East Zonal Chapter Mobilization, State Liaison & Member Coordination",
+    email: "northeast@cesspa.org.ng",
+    phone: "+2348062732323",
+    image: "/images/coordinators/yunusa-yakubu-galadima.jpg",
+  },
+  {
+    id: "zonal-6",
+    name: "Dalhat Maitama Garba",
+    credentials: "F-SSCP, F-ESCP",
+    role: "North-West Coordinator",
+    category: "zonal",
+    badge: "ZONAL COORDINATOR",
+    badgeVariant: "zonal",
+    office: "Ecobalance Consult Ltd, Kano",
+    portfolio: "North-West Zonal Chapter Mobilization, State Liaison & Member Coordination",
+    email: "dgmaitama@gmail.com",
+    phone: "+2348035667385",
+    image: "/images/coordinators/dalhat-maitama-garba.jpg",
   },
 
   // ==========================================
@@ -232,6 +366,10 @@ export const ALL_LEADERSHIP_MEMBERS: LeadershipMember[] = [
 export function ExecutivesClient() {
   const [filter, setFilter] = useState<"all" | "executive" | "zonal" | "advisory">("all");
 
+  const executiveCount = ALL_LEADERSHIP_MEMBERS.filter((m) => m.category === "executive").length;
+  const zonalCount = ALL_LEADERSHIP_MEMBERS.filter((m) => m.category === "zonal").length;
+  const advisoryCount = ALL_LEADERSHIP_MEMBERS.filter((m) => m.category === "advisory").length;
+
   const filteredMembers =
     filter === "all"
       ? ALL_LEADERSHIP_MEMBERS
@@ -278,7 +416,7 @@ export function ExecutivesClient() {
                 : "bg-white text-ink-body border border-brand-border hover:border-forest-green"
             }`}
           >
-            Executive Council (7)
+            Executive Council ({executiveCount})
           </button>
           <button
             type="button"
@@ -289,7 +427,7 @@ export function ExecutivesClient() {
                 : "bg-white text-ink-body border border-brand-border hover:border-forest-green"
             }`}
           >
-            Zonal Leadership (1)
+            Zonal Leadership ({zonalCount})
           </button>
           <button
             type="button"
@@ -300,7 +438,7 @@ export function ExecutivesClient() {
                 : "bg-white text-ink-body border border-brand-border hover:border-forest-green"
             }`}
           >
-            National Advisory Committee (7)
+            National Advisory Committee ({advisoryCount})
           </button>
         </div>
 
@@ -322,7 +460,7 @@ export function ExecutivesClient() {
                     src={member.image}
                     alt={member.name}
                     fill
-                    className="object-cover object-center"
+                    className="object-cover object-top"
                   />
                   <div
                     className={`absolute top-3 right-3 font-montserrat font-bold text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded shadow-xs ${
@@ -360,9 +498,22 @@ export function ExecutivesClient() {
                     </p>
                   </div>
 
-                  <div className="flex items-center gap-1.5 text-xs text-ink-muted">
-                    <MapPin className="w-3.5 h-3.5 text-forest-green shrink-0" />
-                    <span>{member.office}</span>
+                  <div className="space-y-1.5 text-xs text-ink-muted">
+                    <div className="flex items-start gap-1.5">
+                      <MapPin className="w-3.5 h-3.5 text-forest-green shrink-0 mt-0.5" />
+                      <span>{member.office}</span>
+                    </div>
+                    {member.phone && (
+                      <div className="flex items-center gap-1.5">
+                        <Phone className="w-3.5 h-3.5 text-forest-green shrink-0" />
+                        <a
+                          href={`tel:${member.phone}`}
+                          className="hover:text-forest-green transition-colors"
+                        >
+                          {member.phone}
+                        </a>
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
